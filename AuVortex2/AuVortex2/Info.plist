@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>English</string>
+	<key>CFBundleExecutable</key>
+	<string>AuVortex2</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.aureal.driver.AuVortex2</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>AuVortex2</string>
+	<key>CFBundlePackageType</key>
+	<string>KEXT</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleVersion</key>
+<string>0.1.10</string>
+	<key>IOKitPersonalities</key>
+	<dict>
+		<key>AuVortex2</key>
+		<dict>
+			<key>CFBundleIdentifier</key>
+			<string>com.aureal.driver.AuVortex2</string>
+			<key>IOClass</key>
+			<string>AuVortex2Device</string>
+			<key>IOProviderClass</key>
+			<string>IOPCIDevice</string>
+			<key>IOPCIMatch</key>
+			<string>0x000212EB</string>
+			<key>IOProbeScore</key>
+			<integer>1000</integer>
+			<key>IONameMatch</key>
+			<string>pci12eb,2</string>
+		</dict>
+	</dict>
+	<key>OSBundleLibraries</key>
+	<dict>
+		<key>com.apple.iokit.IOAudioFamily</key>
+		<string>1.1d25</string>
+		<key>com.apple.iokit.IOPCIFamily</key>
+		<string>1.0</string>
+		<key>com.apple.kpi.bsd</key>
+		<string>9.0</string>
+		<key>com.apple.kpi.iokit</key>
+		<string>9.0.0d1</string>
+		<key>com.apple.kpi.libkern</key>
+		<string>9.0.0d1</string>
+		<key>com.apple.kpi.mach</key>
+		<string>9.0.0d1</string>
+	</dict>
+</dict>
+</plist>

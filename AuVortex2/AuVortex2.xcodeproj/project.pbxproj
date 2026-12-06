@@ -1,0 +1,213 @@
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 45;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* AuVortex2Device.cpp in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* AuVortex2Device.cpp */; };
+		A10000000000000000000002 /* AuVortex2Engine.cpp in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* AuVortex2Engine.cpp */; };
+		A10000000000000000000003 /* AuVortex2Hardware.cpp in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* AuVortex2Hardware.cpp */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A20000000000000000000001 /* AuVortex2Device.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = AuVortex2Device.cpp; sourceTree = "<group>"; };
+		A20000000000000000000002 /* AuVortex2Engine.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = AuVortex2Engine.cpp; sourceTree = "<group>"; };
+		A20000000000000000000003 /* AuVortex2Device.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AuVortex2Device.h; sourceTree = "<group>"; };
+		A20000000000000000000004 /* AuVortex2Engine.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AuVortex2Engine.h; sourceTree = "<group>"; };
+		A20000000000000000000005 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A20000000000000000000006 /* AuVortex2.kext */ = {isa = PBXFileReference; explicitFileType = wrapper.kext; includeInIndex = 0; path = AuVortex2.kext; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000007 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		A20000000000000000000008 /* AuVortex2Hardware.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = AuVortex2Hardware.cpp; sourceTree = "<group>"; };
+		A20000000000000000000009 /* AuVortex2Hardware.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AuVortex2Hardware.h; sourceTree = "<group>"; };
+		A20000000000000000000010 /* COPYING */ = {isa = PBXFileReference; lastKnownFileType = text; path = COPYING; sourceTree = "<group>"; };
+		A20000000000000000000011 /* THIRD-PARTY-NOTICES */ = {isa = PBXFileReference; lastKnownFileType = text; path = "THIRD-PARTY-NOTICES"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A40000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A40000000000000000000002 /* AuVortex2 */,
+				A20000000000000000000007 /* README.md */,
+				A20000000000000000000010 /* COPYING */,
+				A20000000000000000000011 /* THIRD-PARTY-NOTICES */,
+				A40000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A40000000000000000000002 /* AuVortex2 */ = {
+			isa = PBXGroup;
+			path = AuVortex2;
+			sourceTree = "<group>";
+			children = (
+				A20000000000000000000001 /* AuVortex2Device.cpp */,
+				A20000000000000000000003 /* AuVortex2Device.h */,
+				A20000000000000000000002 /* AuVortex2Engine.cpp */,
+				A20000000000000000000004 /* AuVortex2Engine.h */,
+				A20000000000000000000008 /* AuVortex2Hardware.cpp */,
+				A20000000000000000000009 /* AuVortex2Hardware.h */,
+				A20000000000000000000005 /* Info.plist */,
+			);
+		};
+		A40000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000006 /* AuVortex2.kext */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000000000000000000001 /* AuVortex2 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A70000000000000000000001 /* Build configuration list for PBXNativeTarget "AuVortex2" */;
+			buildPhases = (
+				A60000000000000000000001 /* Sources */,
+				A30000000000000000000001 /* Frameworks */,
+				A60000000000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AuVortex2;
+			productName = AuVortex2;
+			productReference = A20000000000000000000006 /* AuVortex2.kext */;
+			productType = "com.apple.product-type.kernel-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A50000000000000000000002 /* Project object */ = {
+			isa = PBXProject;
+			buildConfigurationList = A70000000000000000000002 /* Build configuration list for PBXProject "AuVortex2" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			mainGroup = A40000000000000000000001;
+			productRefGroup = A40000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000000000000000000001 /* AuVortex2 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A60000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A60000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* AuVortex2Device.cpp in Sources */,
+				A10000000000000000000002 /* AuVortex2Engine.cpp in Sources */,
+				A10000000000000000000003 /* AuVortex2Hardware.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A80000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = x86_64;
+				COPY_PHASE_STRIP = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)");
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				HEADER_SEARCH_PATHS = "$(SDKROOT)/System/Library/Frameworks/Kernel.framework/Headers";
+				INFOPLIST_FILE = AuVortex2/Info.plist;
+				INSTALL_PATH = /System/Library/Extensions;
+				MACOSX_DEPLOYMENT_TARGET = 10.6;
+				PRODUCT_NAME = AuVortex2;
+				SDKROOT = macosx10.6;
+				WRAPPER_EXTENSION = kext;
+			};
+			name = Debug;
+		};
+		A80000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = x86_64;
+				COPY_PHASE_STRIP = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = ("NDEBUG=1", "$(inherited)");
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				HEADER_SEARCH_PATHS = "$(SDKROOT)/System/Library/Frameworks/Kernel.framework/Headers";
+				INFOPLIST_FILE = AuVortex2/Info.plist;
+				INSTALL_PATH = /System/Library/Extensions;
+				MACOSX_DEPLOYMENT_TARGET = 10.6;
+				PRODUCT_NAME = AuVortex2;
+				SDKROOT = macosx10.6;
+				WRAPPER_EXTENSION = kext;
+			};
+			name = Release;
+		};
+		A80000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = x86_64;
+				SDKROOT = macosx10.6;
+			};
+			name = Debug;
+		};
+		A80000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = x86_64;
+				SDKROOT = macosx10.6;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A70000000000000000000001 /* Build configuration list for PBXNativeTarget "AuVortex2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A80000000000000000000001 /* Debug */,
+				A80000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A70000000000000000000002 /* Build configuration list for PBXProject "AuVortex2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A80000000000000000000003 /* Debug */,
+				A80000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A50000000000000000000002 /* Project object */;
+}

@@ -1,0 +1,251 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 46;
+    objects = {
+        A10000000000000000000001 /* pane source */ = {
+            isa = PBXBuildFile;
+            fileRef = A20000000000000000000001;
+        };
+        A10000000000000000000002 /* control access */ = {
+            isa = PBXBuildFile;
+            fileRef = A20000000000000000000004;
+        };
+        A10000000000000000000003 /* PreferencePanes.framework */ = {
+            isa = PBXBuildFile;
+            fileRef = A20000000000000000000006;
+        };
+        A10000000000000000000004 /* Cocoa.framework */ = {
+            isa = PBXBuildFile;
+            fileRef = A20000000000000000000007;
+        };
+        A10000000000000000000005 /* IOKit.framework */ = {
+            isa = PBXBuildFile;
+            fileRef = A20000000000000000000008;
+        };
+        A20000000000000000000001 /* Aureal3DPreferencePane.m */ = {
+            isa = PBXFileReference;
+            lastKnownFileType = sourcecode.c.objc;
+            path = Aureal3DPreferencePane.m;
+            sourceTree = "<group>";
+        };
+        A20000000000000000000002 /* Aureal3DPreferencePane.h */ = {
+            isa = PBXFileReference;
+            lastKnownFileType = sourcecode.c.h;
+            path = Aureal3DPreferencePane.h;
+            sourceTree = "<group>";
+        };
+        A20000000000000000000003 /* Info.plist */ = {
+            isa = PBXFileReference;
+            lastKnownFileType = text.plist.xml;
+            path = Info.plist;
+            sourceTree = "<group>";
+        };
+        A20000000000000000000004 /* Aureal3DControlAccess.m */ = {
+            isa = PBXFileReference;
+            lastKnownFileType = sourcecode.c.objc;
+            path = ../UserSupport/Aureal3DControlAccess.m;
+            sourceTree = "<group>";
+        };
+        A20000000000000000000005 /* Aureal3DControlAccess.h */ = {
+            isa = PBXFileReference;
+            lastKnownFileType = sourcecode.c.h;
+            path = ../UserSupport/Aureal3DControlAccess.h;
+            sourceTree = "<group>";
+        };
+        A20000000000000000000006 /* PreferencePanes.framework */ = {
+            isa = PBXFileReference;
+            lastKnownFileType = wrapper.framework;
+            name = PreferencePanes.framework;
+            path = System/Library/Frameworks/PreferencePanes.framework;
+            sourceTree = SDKROOT;
+        };
+        A20000000000000000000007 /* Cocoa.framework */ = {
+            isa = PBXFileReference;
+            lastKnownFileType = wrapper.framework;
+            name = Cocoa.framework;
+            path = System/Library/Frameworks/Cocoa.framework;
+            sourceTree = SDKROOT;
+        };
+        A20000000000000000000008 /* IOKit.framework */ = {
+            isa = PBXFileReference;
+            lastKnownFileType = wrapper.framework;
+            name = IOKit.framework;
+            path = System/Library/Frameworks/IOKit.framework;
+            sourceTree = SDKROOT;
+        };
+        A30000000000000000000001 /* Aureal3D.prefPane */ = {
+            isa = PBXFileReference;
+            explicitFileType = wrapper.cfbundle;
+            includeInIndex = 0;
+            path = Aureal3D.prefPane;
+            sourceTree = BUILT_PRODUCTS_DIR;
+        };
+        A50000000000000000000001 = {
+            isa = PBXGroup;
+            children = (
+                A50000000000000000000002,
+                A50000000000000000000003,
+                A50000000000000000000004,
+            );
+            sourceTree = "<group>";
+        };
+        A50000000000000000000002 /* ControlPane */ = {
+            isa = PBXGroup;
+            children = (
+                A20000000000000000000001,
+                A20000000000000000000002,
+                A20000000000000000000003,
+                A20000000000000000000004,
+                A20000000000000000000005,
+            );
+            sourceTree = "<group>";
+        };
+        A50000000000000000000003 /* Frameworks */ = {
+            isa = PBXGroup;
+            children = (
+                A20000000000000000000006,
+                A20000000000000000000007,
+                A20000000000000000000008,
+            );
+            name = Frameworks;
+            sourceTree = "<group>";
+        };
+        A50000000000000000000004 /* Products */ = {
+            isa = PBXGroup;
+            children = (A30000000000000000000001,);
+            name = Products;
+            sourceTree = "<group>";
+        };
+        A40000000000000000000001 /* Frameworks phase */ = {
+            isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                A10000000000000000000003,
+                A10000000000000000000004,
+                A10000000000000000000005,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        A60000000000000000000001 /* Aureal3D target */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = A70000000000000000000002;
+            buildPhases = (
+                A80000000000000000000001,
+                A40000000000000000000001,
+                A90000000000000000000001,
+            );
+            buildRules = ();
+            dependencies = ();
+            name = Aureal3D;
+            productName = Aureal3D;
+            productReference = A30000000000000000000001;
+            productType = "com.apple.product-type.bundle";
+        };
+        AA0000000000000000000001 /* Project object */ = {
+            isa = PBXProject;
+            attributes = { LastUpgradeCheck = 0420; };
+            buildConfigurationList = A70000000000000000000001;
+            compatibilityVersion = "Xcode 3.2";
+            developmentRegion = English;
+            hasScannedForEncodings = 0;
+            knownRegions = (en, Base);
+            mainGroup = A50000000000000000000001;
+            productRefGroup = A50000000000000000000004;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (A60000000000000000000001,);
+        };
+        A90000000000000000000001 /* Resources phase */ = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = ();
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        A80000000000000000000001 /* Sources phase */ = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                A10000000000000000000001,
+                A10000000000000000000002,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        A70000000000000000000001 /* Project configs */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                AF0000000000000000000001,
+                AF0000000000000000000002,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        A70000000000000000000002 /* Target configs */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                AF0000000000000000000003,
+                AF0000000000000000000004,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        AF0000000000000000000001 /* Project Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ARCHS = i386;
+                GCC_C_LANGUAGE_STANDARD = gnu99;
+                GCC_VERSION = com.apple.compilers.llvmgcc42;
+                SDKROOT = macosx10.6;
+            };
+            name = Debug;
+        };
+        AF0000000000000000000002 /* Project Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ARCHS = i386;
+                GCC_C_LANGUAGE_STANDARD = gnu99;
+                GCC_VERSION = com.apple.compilers.llvmgcc42;
+                SDKROOT = macosx10.6;
+            };
+            name = Release;
+        };
+        AF0000000000000000000003 /* Target Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ARCHS = i386;
+                CLANG_ENABLE_OBJC_ARC = NO;
+                GCC_OBJC_GC = unsupported;
+                GCC_VERSION = com.apple.compilers.llvmgcc42;
+                INFOPLIST_FILE = Info.plist;
+                MACOSX_DEPLOYMENT_TARGET = 10.6;
+                MACH_O_TYPE = mh_bundle;
+                ONLY_ACTIVE_ARCH = NO;
+                PRODUCT_NAME = Aureal3D;
+                SDKROOT = macosx10.6;
+                VALID_ARCHS = i386;
+                WRAPPER_EXTENSION = prefPane;
+            };
+            name = Debug;
+        };
+        AF0000000000000000000004 /* Target Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ARCHS = i386;
+                CLANG_ENABLE_OBJC_ARC = NO;
+                GCC_OBJC_GC = unsupported;
+                GCC_VERSION = com.apple.compilers.llvmgcc42;
+                INFOPLIST_FILE = Info.plist;
+                MACOSX_DEPLOYMENT_TARGET = 10.6;
+                MACH_O_TYPE = mh_bundle;
+                ONLY_ACTIVE_ARCH = NO;
+                PRODUCT_NAME = Aureal3D;
+                SDKROOT = macosx10.6;
+                VALID_ARCHS = i386;
+                WRAPPER_EXTENSION = prefPane;
+            };
+            name = Release;
+        };
+    };
+    rootObject = AA0000000000000000000001;
+}
